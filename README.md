@@ -1,4 +1,4 @@
-# **Multi-omics profiling reveals an association between enhanced monocyte phagocytic signatures and lecanemab response in early Alzheimer’s disease**
+# **Peripheral monocyte phagocytic signatures associated with lecanemab response in early Alzheimer’s disease: a longitudinal multi-omics study**
 
 
 
