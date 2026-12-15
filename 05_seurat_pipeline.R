@@ -65,7 +65,7 @@ library(qs)
 files = list.files(path = "data")
 dir.create("data_processed")
 
-for (i in 24:29) {
+for (i in 1:length(files) {
   seu = Read10X(paste0("data/", files[i]))
 
   seu = process_seurat_object(seu = seu)
